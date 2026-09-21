@@ -1,0 +1,1201 @@
+Patient_id,Age,Gender,Fever,Cough,Fatique,Headache,Shortness_of_breath,Diabetes_history,Smoker,Blood_pressure,Cholestrol,Diagnosis
+1,69,Male,0,0,0,1,0,0,0,94,211,Healthy
+2,64,Male,1,1,0,0,1,0,1,140,195,Respiratory Disease
+3,40,Male,0,0,0,0,0,1,0,153,205,Heart Disease
+4,84,Male,0,0,1,0,1,0,0,131,193,Heart Disease
+5,45,Male,0,0,0,0,0,0,1,118,193,Healthy
+6,77,Female,0,0,0,0,1,1,0,141,228,Heart Disease
+7,41,Male,1,0,1,1,0,0,0,130,197,Flu
+8,56,Female,0,0,0,0,0,0,0,129,178,Healthy
+9,49,Female,0,0,0,0,0,1,0,139,229,Heart Disease
+10,29,Male,0,1,1,1,0,0,0,115,187,Flu
+11,58,Female,0,0,0,0,0,1,0,103,183,Healthy
+12,63,Female,0,0,1,0,0,0,1,127,179,Diabetes Complication
+13,27,Female,0,0,0,0,0,0,0,119,184,Healthy
+14,49,Female,1,1,1,1,0,1,0,127,277,Respiratory Disease
+15,43,Female,0,0,1,0,1,1,0,147,210,Diabetes Complication
+16,64,Male,0,1,0,1,0,0,0,125,178,Healthy
+17,62,Male,0,0,0,0,1,0,0,166,262,Heart Disease
+18,41,Female,0,0,0,0,0,0,0,109,197,Healthy
+19,73,Male,1,1,1,0,0,0,1,135,209,Flu
+20,74,Male,1,1,0,0,0,0,1,137,151,Healthy
+21,50,Male,0,0,1,0,1,0,0,148,219,Heart Disease
+22,69,Female,1,1,0,1,0,0,0,134,178,Flu
+23,31,Male,1,1,1,0,1,0,1,129,163,Respiratory Disease
+24,41,Male,0,0,1,0,0,1,0,135,225,Diabetes Complication
+25,32,Female,0,0,1,0,1,1,0,127,199,Respiratory Disease
+26,73,Male,0,0,1,0,0,0,1,108,267,Flu
+27,69,Female,1,0,1,0,0,0,0,117,197,Flu
+28,53,Male,0,1,0,0,0,0,0,99,165,Healthy
+29,40,Male,1,1,1,1,1,0,0,115,222,Flu
+30,51,Female,0,1,0,0,1,1,1,103,183,Respiratory Disease
+31,82,Female,0,1,1,0,1,1,0,116,245,Heart Disease
+32,34,Male,0,0,1,0,1,0,0,131,167,Healthy
+33,59,Male,0,0,0,1,0,0,1,114,225,Healthy
+34,70,Male,0,0,0,0,0,0,0,126,173,Healthy
+35,39,Female,0,0,0,0,0,0,0,137,186,Healthy
+36,46,Female,0,0,1,0,0,0,0,115,219,Diabetes Complication
+37,82,Male,0,0,1,0,1,0,0,140,185,Diabetes Complication
+38,69,Male,0,0,0,1,0,0,0,105,164,Healthy
+39,60,Female,0,0,1,1,0,0,0,99,126,Flu
+40,73,Female,0,0,1,0,0,1,1,129,182,Heart Disease
+41,70,Female,0,1,1,1,0,0,1,128,208,Respiratory Disease
+42,53,Female,1,0,0,0,0,0,1,141,179,Healthy
+43,28,Female,0,1,1,0,1,0,1,125,174,Respiratory Disease
+44,72,Female,0,1,1,1,1,0,0,108,203,Flu
+45,28,Male,1,1,1,1,0,0,1,117,211,Flu
+46,58,Female,0,0,1,1,0,1,1,139,200,Diabetes Complication
+47,80,Female,0,1,1,1,0,0,0,132,189,Flu
+48,75,Male,1,0,0,1,1,1,1,129,182,Respiratory Disease
+49,30,Male,0,0,0,1,0,0,0,119,159,Healthy
+50,47,Male,0,1,1,0,0,0,0,119,173,Flu
+51,45,Male,0,0,0,0,0,0,1,120,139,Healthy
+52,22,Male,0,0,0,0,0,0,0,100,147,Healthy
+53,85,Male,0,0,1,0,0,1,0,164,220,Heart Disease
+54,41,Female,0,0,0,0,0,0,0,116,164,Healthy
+55,74,Female,0,0,0,1,0,1,0,108,159,Healthy
+56,82,Female,0,0,0,0,1,0,0,156,217,Heart Disease
+57,34,Female,0,0,0,0,0,0,0,98,222,Healthy
+58,57,Male,0,0,0,0,0,0,0,103,148,Healthy
+59,75,Female,0,0,1,0,1,0,0,117,208,Flu
+60,74,Female,1,1,1,0,0,0,1,114,192,Flu
+61,68,Female,0,0,0,0,0,0,1,119,170,Healthy
+62,40,Male,0,0,0,0,1,0,0,133,240,Heart Disease
+63,84,Male,1,0,0,0,0,0,0,154,212,Heart Disease
+64,43,Male,0,0,1,0,1,0,1,120,169,Diabetes Complication
+65,39,Female,0,0,0,0,0,0,0,97,152,Healthy
+66,45,Female,0,1,0,1,0,0,1,132,185,Respiratory Disease
+67,69,Male,0,0,0,0,0,0,0,97,147,Healthy
+68,42,Male,0,0,1,1,0,1,0,139,228,Diabetes Complication
+69,50,Male,0,1,1,1,1,0,0,141,195,Flu
+70,38,Female,0,0,1,0,0,0,0,119,197,Diabetes Complication
+71,77,Male,0,1,1,0,0,0,0,154,226,Diabetes Complication
+72,74,Male,0,1,0,0,0,0,0,125,208,Healthy
+73,35,Female,0,0,0,0,0,0,0,122,166,Healthy
+74,76,Female,0,0,1,0,0,1,1,137,225,Diabetes Complication
+75,38,Female,0,0,0,0,0,0,0,123,233,Heart Disease
+76,81,Female,1,1,0,0,1,0,0,136,145,Respiratory Disease
+77,49,Female,0,0,1,0,0,0,0,163,187,Diabetes Complication
+78,70,Female,1,1,1,1,0,1,0,135,193,Flu
+79,23,Female,0,1,0,0,0,0,0,112,144,Healthy
+80,37,Female,1,0,1,1,0,0,0,95,222,Healthy
+81,64,Male,0,0,0,0,0,0,0,114,160,Healthy
+82,65,Female,0,1,0,0,1,0,0,136,197,Respiratory Disease
+83,60,Female,0,0,0,0,1,0,0,116,172,Healthy
+84,73,Male,0,0,1,1,0,1,1,108,253,Heart Disease
+85,59,Female,1,0,0,0,0,1,0,164,218,Diabetes Complication
+86,23,Female,0,0,0,0,0,0,1,112,180,Healthy
+87,64,Male,1,1,1,1,1,0,0,100,210,Flu
+88,62,Male,0,0,0,0,0,1,0,101,172,Healthy
+89,61,Female,0,1,0,0,1,0,1,110,253,Respiratory Disease
+90,55,Female,0,0,1,0,0,0,0,133,231,Diabetes Complication
+91,31,Female,0,0,0,0,0,0,1,115,168,Healthy
+92,71,Male,0,0,0,0,1,0,0,129,160,Healthy
+93,32,Male,0,1,0,0,0,0,0,103,167,Healthy
+94,82,Male,1,1,1,1,0,0,0,138,187,Respiratory Disease
+95,55,Male,0,0,0,0,0,0,1,106,144,Healthy
+96,42,Female,0,1,0,0,0,0,0,106,114,Healthy
+97,64,Female,0,0,0,0,0,0,0,118,118,Healthy
+98,72,Female,0,0,0,0,0,0,0,100,171,Healthy
+99,80,Male,0,1,1,1,0,0,0,149,207,Respiratory Disease
+100,43,Female,1,1,0,1,1,0,0,128,241,Flu
+101,64,Male,0,0,0,0,0,0,0,107,182,Healthy
+102,36,Male,1,1,0,1,0,0,0,135,173,Flu
+103,35,Male,0,0,1,1,1,0,1,124,217,Heart Disease
+104,72,Male,1,1,1,1,0,0,0,98,126,Flu
+105,73,Male,0,0,0,0,0,1,0,149,280,Heart Disease
+106,49,Female,1,0,1,1,0,0,0,93,183,Flu
+107,55,Male,0,0,0,0,0,0,0,120,205,Healthy
+108,19,Male,0,0,0,1,0,0,0,118,145,Healthy
+109,53,Female,1,0,0,0,0,1,0,127,205,Diabetes Complication
+110,56,Male,1,1,0,1,1,0,1,108,216,Respiratory Disease
+111,20,Female,0,0,0,0,1,1,0,113,177,Healthy
+112,44,Male,0,0,1,0,1,0,0,153,213,Heart Disease
+113,64,Female,0,0,1,0,0,0,0,81,167,Healthy
+114,59,Male,0,0,0,0,1,0,1,152,252,Diabetes Complication
+115,26,Female,1,1,1,1,0,1,0,107,156,Flu
+116,59,Male,1,1,1,0,0,0,1,107,184,Flu
+117,58,Female,0,1,0,0,1,0,0,171,214,Heart Disease
+118,31,Male,0,1,1,0,0,1,0,142,206,Diabetes Complication
+119,52,Female,1,0,1,1,0,0,1,122,190,Flu
+120,48,Male,0,0,0,0,0,0,0,116,227,Healthy
+121,57,Female,1,0,0,0,1,1,1,124,274,Heart Disease
+122,35,Female,0,1,0,1,0,0,0,102,199,Flu
+123,75,Female,0,0,0,0,0,0,0,122,169,Healthy
+124,72,Male,0,1,1,0,0,0,0,121,156,Flu
+125,83,Male,1,1,0,1,1,1,0,152,184,Respiratory Disease
+126,44,Female,0,0,0,0,1,0,0,123,190,Healthy
+127,20,Male,1,0,1,1,0,0,0,139,187,Flu
+128,23,Male,0,0,0,0,0,0,0,124,163,Healthy
+129,80,Female,1,0,0,0,1,0,0,120,161,Respiratory Disease
+130,69,Male,0,0,1,0,0,0,0,121,192,Respiratory Disease
+131,82,Female,0,1,1,0,1,0,0,153,242,Heart Disease
+132,79,Male,1,0,0,1,0,1,1,139,207,Diabetes Complication
+133,60,Male,0,0,0,0,0,0,0,96,163,Healthy
+134,63,Female,0,0,0,0,1,0,1,119,229,Heart Disease
+135,61,Male,0,0,1,0,0,1,1,118,175,Diabetes Complication
+136,48,Female,1,1,0,0,1,1,1,129,210,Respiratory Disease
+137,48,Male,0,0,0,0,0,0,0,130,167,Healthy
+138,79,Male,0,0,0,0,0,0,1,166,202,Heart Disease
+139,79,Female,1,1,0,1,0,1,1,121,218,Flu
+140,63,Male,0,0,1,0,0,0,0,110,160,Healthy
+141,56,Male,0,0,0,0,0,1,0,118,237,Diabetes Complication
+142,36,Male,0,0,0,0,1,0,0,135,240,Diabetes Complication
+143,22,Female,0,0,1,0,0,0,0,88,132,Healthy
+144,75,Female,0,0,1,0,1,1,1,153,261,Heart Disease
+145,33,Male,0,0,0,0,0,0,0,87,188,Healthy
+146,27,Female,0,0,0,0,0,0,0,103,174,Healthy
+147,55,Male,0,0,0,0,0,0,0,88,138,Healthy
+148,76,Male,0,0,0,1,0,1,0,165,208,Diabetes Complication
+149,52,Male,0,1,0,0,0,0,1,144,238,Heart Disease
+150,31,Male,0,0,0,0,0,1,0,119,201,Healthy
+151,47,Female,0,0,1,0,0,1,0,130,218,Diabetes Complication
+152,47,Female,0,0,0,0,0,0,0,142,148,Healthy
+153,49,Male,1,0,0,0,0,0,0,123,208,Flu
+154,70,Female,1,0,1,0,0,0,0,121,192,Flu
+155,77,Female,0,0,0,0,1,1,0,127,219,Diabetes Complication
+156,60,Male,1,0,1,1,0,1,0,123,208,Diabetes Complication
+157,64,Female,0,0,1,0,1,0,1,150,202,Heart Disease
+158,43,Female,0,0,0,1,0,0,0,115,175,Healthy
+159,27,Female,0,0,0,0,0,0,0,111,226,Healthy
+160,58,Female,0,0,0,0,1,0,0,115,202,Healthy
+161,49,Male,0,0,0,0,1,0,0,128,182,Healthy
+162,37,Male,0,1,1,1,0,0,1,127,147,Respiratory Disease
+163,66,Male,0,0,0,0,1,0,0,139,213,Heart Disease
+164,63,Male,0,0,0,0,0,0,0,117,183,Healthy
+165,70,Female,1,0,1,0,1,1,0,131,202,Diabetes Complication
+166,45,Male,0,0,1,0,1,0,0,107,225,Respiratory Disease
+167,64,Male,0,0,0,0,0,0,0,118,146,Healthy
+168,29,Male,0,0,0,0,0,0,0,108,166,Healthy
+169,85,Female,0,0,1,0,1,1,0,138,236,Heart Disease
+170,56,Female,0,0,1,0,1,0,1,136,150,Respiratory Disease
+171,27,Male,0,0,0,1,0,0,0,100,148,Healthy
+172,60,Female,0,0,0,0,0,0,0,101,183,Healthy
+173,34,Female,0,1,1,0,1,0,1,94,253,Respiratory Disease
+174,37,Male,0,0,0,0,1,1,0,138,241,Diabetes Complication
+175,40,Male,1,0,0,1,0,0,0,121,190,Healthy
+176,71,Male,0,0,0,0,0,0,0,127,212,Healthy
+177,84,Female,1,0,0,0,1,0,1,111,187,Respiratory Disease
+178,22,Female,1,0,1,0,0,0,0,115,225,Flu
+179,48,Female,0,0,0,0,0,0,0,125,137,Healthy
+180,41,Male,0,0,0,0,1,0,0,129,179,Healthy
+181,43,Female,0,0,0,0,0,0,0,109,182,Healthy
+182,64,Male,0,0,1,0,1,1,0,134,271,Heart Disease
+183,48,Female,0,1,0,0,0,0,0,97,255,Healthy
+184,66,Female,0,0,0,1,0,0,0,176,162,Healthy
+185,32,Female,0,1,0,1,1,0,1,100,188,Respiratory Disease
+186,73,Male,0,0,1,0,0,0,0,125,181,Healthy
+187,66,Male,0,0,0,0,0,0,1,147,254,Heart Disease
+188,62,Female,0,0,1,0,0,1,0,117,229,Diabetes Complication
+189,37,Male,0,1,1,0,1,0,0,135,239,Diabetes Complication
+190,54,Male,1,0,1,1,0,0,0,114,160,Healthy
+191,77,Female,0,0,0,0,0,0,0,132,223,Heart Disease
+192,31,Male,1,0,0,0,0,0,0,106,192,Healthy
+193,48,Female,0,0,0,0,0,0,1,103,202,Healthy
+194,39,Male,0,0,0,0,0,0,0,134,201,Heart Disease
+195,75,Female,1,1,1,1,1,1,1,114,170,Respiratory Disease
+196,74,Male,1,0,0,0,1,0,0,92,160,Healthy
+197,21,Male,0,0,0,1,0,0,0,107,172,Healthy
+198,35,Male,1,1,0,0,0,1,0,107,202,Flu
+199,58,Female,0,0,0,0,0,0,0,151,223,Heart Disease
+200,52,Female,0,0,0,0,0,0,0,103,199,Healthy
+201,44,Male,1,0,1,1,1,0,0,99,196,Flu
+202,25,Female,0,0,0,0,0,1,0,131,145,Healthy
+203,26,Male,0,0,0,1,0,1,0,121,178,Healthy
+204,33,Male,0,0,1,0,1,0,0,162,271,Diabetes Complication
+205,45,Male,0,0,0,1,0,0,0,130,162,Healthy
+206,67,Male,0,0,1,0,0,1,0,123,184,Healthy
+207,33,Male,0,0,1,1,1,0,0,131,227,Diabetes Complication
+208,73,Female,0,0,0,1,1,0,0,148,206,Heart Disease
+209,81,Male,0,0,1,0,0,0,1,144,274,Respiratory Disease
+210,41,Female,1,0,0,0,1,0,0,135,164,Heart Disease
+211,25,Male,0,1,1,1,0,0,1,139,184,Flu
+212,77,Female,0,0,1,1,0,0,0,149,227,Heart Disease
+213,23,Male,0,0,0,0,0,0,0,122,154,Healthy
+214,49,Male,0,0,1,0,0,0,0,82,155,Healthy
+215,34,Male,0,0,1,0,0,1,0,141,249,Diabetes Complication
+216,49,Female,0,0,0,0,0,0,0,96,171,Healthy
+217,45,Female,0,0,1,0,1,0,0,122,196,Diabetes Complication
+218,67,Male,0,0,0,0,0,0,0,106,210,Flu
+219,34,Male,0,0,0,0,0,0,0,80,197,Healthy
+220,61,Male,0,0,0,1,1,0,0,155,215,Heart Disease
+221,19,Male,1,1,1,1,1,1,0,106,163,Flu
+222,34,Female,0,0,0,0,1,0,0,119,205,Healthy
+223,55,Male,0,0,0,1,1,0,0,133,200,Heart Disease
+224,64,Female,0,0,0,0,0,0,0,100,207,Healthy
+225,82,Female,1,1,0,0,1,0,0,128,189,Diabetes Complication
+226,51,Male,0,0,1,0,0,0,0,152,218,Diabetes Complication
+227,54,Female,1,0,0,0,0,0,0,85,131,Healthy
+228,36,Female,0,0,0,0,0,0,0,157,171,Healthy
+229,60,Male,1,1,0,1,0,0,0,127,229,Flu
+230,49,Male,0,0,1,1,0,1,1,152,176,Diabetes Complication
+231,38,Female,1,1,1,0,1,0,0,109,158,Respiratory Disease
+232,64,Female,0,0,0,0,1,0,1,142,228,Heart Disease
+233,85,Male,0,0,0,1,0,0,0,158,209,Heart Disease
+234,44,Male,0,0,1,0,1,0,0,135,175,Heart Disease
+235,55,Female,1,1,1,1,1,1,0,113,215,Respiratory Disease
+236,72,Female,0,0,1,0,0,0,1,126,223,Diabetes Complication
+237,68,Female,0,0,0,0,0,0,0,125,198,Diabetes Complication
+238,72,Male,0,0,0,1,1,1,0,137,251,Diabetes Complication
+239,59,Male,1,0,0,0,0,0,1,130,190,Respiratory Disease
+240,43,Female,0,0,1,0,1,1,0,139,262,Diabetes Complication
+241,48,Male,0,0,0,1,0,0,0,135,156,Healthy
+242,36,Male,1,1,1,0,0,1,0,124,215,Respiratory Disease
+243,48,Male,0,0,0,0,0,0,0,126,210,Healthy
+244,25,Female,1,1,0,0,0,1,0,111,177,Healthy
+245,59,Female,0,0,0,0,0,1,0,119,218,Diabetes Complication
+246,36,Male,1,1,0,0,0,0,0,99,193,Respiratory Disease
+247,73,Male,0,1,1,0,0,1,0,109,199,Diabetes Complication
+248,22,Female,0,0,0,0,0,0,1,102,149,Healthy
+249,62,Female,0,0,0,0,0,0,1,132,296,Diabetes Complication
+250,79,Male,1,1,1,1,0,0,0,112,176,Flu
+251,67,Female,0,1,0,0,0,0,0,118,208,Heart Disease
+252,56,Female,0,1,1,0,0,0,1,130,245,Respiratory Disease
+253,20,Male,0,0,0,0,0,0,1,118,158,Healthy
+254,46,Female,0,0,0,0,0,0,0,103,233,Healthy
+255,42,Male,0,0,0,1,0,0,0,111,185,Healthy
+256,36,Male,0,0,0,0,0,1,1,156,201,Heart Disease
+257,71,Female,0,0,0,0,0,0,0,117,179,Healthy
+258,41,Male,0,0,0,0,0,0,0,98,150,Healthy
+259,31,Female,0,0,0,0,0,0,0,96,183,Healthy
+260,32,Male,0,0,0,0,0,0,0,114,150,Healthy
+261,76,Male,1,1,0,1,0,0,0,121,211,Flu
+262,64,Female,0,1,0,0,1,1,1,131,190,Heart Disease
+263,38,Male,0,0,0,0,0,0,0,91,156,Healthy
+264,30,Male,0,0,1,0,0,0,0,114,164,Healthy
+265,68,Female,1,0,1,0,1,0,0,152,238,Respiratory Disease
+266,75,Male,0,0,0,0,0,1,0,118,170,Healthy
+267,51,Female,0,1,0,0,0,1,0,124,240,Respiratory Disease
+268,47,Male,0,1,0,0,0,0,0,124,162,Flu
+269,49,Female,1,1,1,1,1,0,1,97,187,Respiratory Disease
+270,36,Male,0,0,0,1,1,0,1,138,210,Heart Disease
+271,52,Male,0,1,0,0,0,1,1,119,175,Respiratory Disease
+272,32,Female,0,0,0,0,1,0,0,102,187,Respiratory Disease
+273,23,Male,1,0,0,0,0,0,0,105,160,Healthy
+274,85,Female,1,1,0,0,1,0,1,115,259,Respiratory Disease
+275,74,Female,0,0,0,1,0,0,1,104,185,Healthy
+276,38,Female,0,0,0,0,0,0,0,142,199,Heart Disease
+277,37,Male,1,0,0,0,0,1,1,143,251,Diabetes Complication
+278,29,Female,0,0,0,0,0,0,0,111,195,Healthy
+279,54,Female,0,0,0,0,0,0,1,81,213,Healthy
+280,44,Male,0,1,1,1,1,0,0,102,201,Respiratory Disease
+281,21,Female,0,1,0,0,0,0,0,90,163,Healthy
+282,48,Male,0,0,0,0,1,0,0,95,200,Healthy
+283,63,Female,1,0,0,0,0,1,0,155,201,Heart Disease
+284,57,Female,0,0,0,0,0,0,0,128,210,Healthy
+285,81,Male,1,1,1,0,1,0,0,119,163,Respiratory Disease
+286,45,Male,1,1,0,0,1,0,1,150,184,Respiratory Disease
+287,73,Male,0,0,0,0,1,1,1,127,201,Respiratory Disease
+288,50,Male,1,0,1,1,0,0,0,105,155,Flu
+289,37,Female,0,0,1,0,0,1,1,141,226,Heart Disease
+290,79,Female,1,1,1,0,0,0,1,146,160,Respiratory Disease
+291,72,Female,0,0,1,1,0,1,0,115,195,Diabetes Complication
+292,67,Female,0,0,0,1,0,0,0,112,131,Healthy
+293,49,Male,0,0,0,0,0,0,1,139,192,Healthy
+294,72,Male,1,0,0,0,0,1,1,109,213,Diabetes Complication
+295,67,Male,1,0,1,0,1,0,0,91,231,Respiratory Disease
+296,57,Male,0,0,0,0,1,0,0,146,195,Heart Disease
+297,44,Female,1,0,0,1,0,1,1,127,208,Diabetes Complication
+298,69,Male,0,0,0,0,0,0,0,108,177,Healthy
+299,85,Male,0,1,0,0,1,0,1,156,219,Heart Disease
+300,62,Male,0,0,0,0,0,0,1,147,209,Diabetes Complication
+301,74,Male,0,1,1,0,1,0,0,128,138,Respiratory Disease
+302,62,Male,0,0,1,0,0,0,0,115,231,Healthy
+303,35,Female,0,0,0,0,1,1,0,120,244,Heart Disease
+304,85,Female,0,1,0,0,1,1,0,130,197,Respiratory Disease
+305,59,Female,1,0,0,0,1,0,1,161,238,Heart Disease
+306,50,Male,0,0,0,0,0,0,0,128,146,Healthy
+307,43,Female,0,0,0,0,1,0,1,119,161,Healthy
+308,50,Female,0,0,0,0,1,0,1,123,197,Heart Disease
+309,57,Male,0,0,0,0,0,0,1,99,219,Healthy
+310,25,Male,1,1,1,0,0,1,0,104,152,Respiratory Disease
+311,82,Male,0,0,0,0,0,1,0,147,190,Heart Disease
+312,82,Female,0,0,0,0,0,0,0,134,214,Heart Disease
+313,70,Male,0,0,0,0,0,0,0,118,153,Healthy
+314,63,Male,1,0,0,1,0,0,0,121,194,Healthy
+315,41,Female,0,0,1,1,1,0,1,160,228,Heart Disease
+316,61,Male,0,0,0,0,0,1,1,104,190,Heart Disease
+317,62,Female,0,1,0,0,0,0,0,108,163,Healthy
+318,43,Female,0,1,1,1,1,0,1,139,202,Respiratory Disease
+319,65,Female,1,1,1,1,0,0,0,87,151,Flu
+320,43,Male,0,0,0,0,0,1,0,102,165,Healthy
+321,62,Male,1,1,0,0,1,0,0,117,218,Respiratory Disease
+322,41,Male,0,0,0,1,0,0,0,120,183,Healthy
+323,44,Male,0,1,0,0,1,1,1,126,168,Respiratory Disease
+324,68,Male,0,0,0,0,1,0,1,137,188,Heart Disease
+325,81,Male,0,1,1,0,1,0,0,122,157,Respiratory Disease
+326,43,Male,0,0,1,0,1,1,1,143,213,Diabetes Complication
+327,38,Male,0,0,0,0,0,0,0,107,186,Healthy
+328,44,Male,0,0,0,0,1,0,0,152,254,Heart Disease
+329,62,Female,0,0,1,0,0,0,0,112,171,Respiratory Disease
+330,71,Female,0,0,1,0,0,1,0,166,181,Diabetes Complication
+331,84,Female,1,1,1,1,0,0,0,151,235,Respiratory Disease
+332,70,Male,0,1,1,0,1,0,1,130,203,Respiratory Disease
+333,50,Male,0,0,1,0,0,1,0,150,227,Diabetes Complication
+334,19,Female,1,1,1,0,0,0,0,117,149,Flu
+335,24,Male,0,0,1,0,0,0,1,116,139,Healthy
+336,48,Male,1,1,1,0,1,0,0,114,196,Respiratory Disease
+337,80,Male,1,1,1,1,0,1,0,134,223,Flu
+338,67,Male,0,0,1,0,1,1,0,130,226,Diabetes Complication
+339,31,Female,0,0,1,1,0,1,0,147,211,Diabetes Complication
+340,40,Male,0,0,0,0,0,0,0,119,170,Healthy
+341,38,Male,1,1,0,1,0,0,0,101,194,Healthy
+342,43,Female,0,0,1,0,0,0,0,117,141,Healthy
+343,62,Female,0,0,0,0,1,0,0,93,184,Healthy
+344,30,Female,1,0,0,0,0,0,0,121,212,Healthy
+345,46,Male,0,0,1,0,0,0,0,163,248,Heart Disease
+346,23,Female,0,0,0,0,0,0,0,119,121,Healthy
+347,45,Female,0,0,0,0,0,0,0,133,144,Healthy
+348,31,Female,0,0,0,0,0,1,0,132,183,Healthy
+349,46,Male,0,0,0,0,0,0,0,111,259,Healthy
+350,62,Female,1,1,0,1,0,0,0,90,191,Flu
+351,33,Male,0,0,1,0,1,1,0,130,172,Diabetes Complication
+352,53,Female,0,0,0,1,1,0,0,109,191,Healthy
+353,50,Female,0,0,0,0,0,0,0,105,143,Healthy
+354,51,Female,0,0,0,0,0,0,0,104,196,Healthy
+355,68,Male,1,0,1,0,1,0,0,121,219,Respiratory Disease
+356,55,Female,0,0,0,0,0,0,0,110,175,Healthy
+357,51,Male,0,0,0,0,0,0,0,122,159,Healthy
+358,46,Male,0,1,0,0,0,0,0,126,212,Flu
+359,84,Male,0,0,1,0,0,1,1,147,210,Diabetes Complication
+360,56,Male,0,0,0,0,0,1,1,150,216,Diabetes Complication
+361,25,Female,0,0,1,0,0,0,0,105,121,Healthy
+362,63,Male,0,0,0,0,0,1,0,117,207,Diabetes Complication
+363,57,Female,0,0,0,0,1,0,1,132,239,Heart Disease
+364,41,Male,0,0,1,0,0,0,0,80,146,Healthy
+365,48,Male,0,0,1,1,1,0,0,146,206,Heart Disease
+366,80,Female,0,0,0,0,1,1,0,134,230,Diabetes Complication
+367,50,Female,0,1,0,0,1,0,1,140,155,Respiratory Disease
+368,32,Female,0,1,0,1,1,1,0,120,184,Respiratory Disease
+369,55,Male,0,0,1,0,1,0,0,109,163,Healthy
+370,46,Male,0,0,1,0,1,0,1,124,172,Healthy
+371,48,Male,1,1,1,1,0,0,0,116,190,Flu
+372,39,Male,0,1,1,1,1,0,1,118,212,Respiratory Disease
+373,59,Male,0,1,1,1,0,0,0,96,186,Healthy
+374,72,Female,0,0,0,0,0,0,0,105,166,Healthy
+375,42,Male,1,0,0,0,1,0,0,111,185,Healthy
+376,66,Male,1,0,0,0,1,1,0,168,197,Heart Disease
+377,30,Female,1,1,0,1,1,1,0,104,192,Respiratory Disease
+378,66,Female,0,0,0,0,1,1,1,138,291,Heart Disease
+379,58,Female,0,0,0,1,0,0,0,116,199,Flu
+380,43,Male,0,0,0,0,0,0,0,122,131,Healthy
+381,42,Female,0,0,1,0,1,0,0,157,281,Heart Disease
+382,53,Male,1,1,1,0,0,1,0,171,235,Diabetes Complication
+383,40,Female,0,0,1,0,0,1,0,140,251,Diabetes Complication
+384,50,Female,1,0,1,0,0,1,0,154,198,Diabetes Complication
+385,50,Female,0,0,1,0,1,1,0,134,230,Diabetes Complication
+386,58,Female,0,1,0,1,0,0,0,150,185,Flu
+387,52,Female,0,0,0,0,0,1,0,138,297,Heart Disease
+388,45,Male,0,0,0,0,0,0,0,101,175,Healthy
+389,76,Male,1,1,1,1,1,0,0,108,165,Flu
+390,36,Male,1,1,0,0,1,1,0,107,156,Respiratory Disease
+391,52,Female,0,1,0,0,1,0,0,113,145,Healthy
+392,22,Male,0,1,0,1,0,0,1,123,171,Healthy
+393,33,Female,1,1,0,1,1,0,0,122,195,Flu
+394,24,Female,0,0,0,0,0,0,0,102,197,Healthy
+395,62,Male,0,0,0,0,1,0,0,133,251,Heart Disease
+396,41,Male,0,1,1,1,1,0,0,103,250,Respiratory Disease
+397,56,Male,0,0,0,0,0,0,0,112,284,Heart Disease
+398,25,Female,0,0,0,0,0,0,0,125,172,Healthy
+399,29,Female,0,0,0,0,1,0,0,117,206,Healthy
+400,62,Male,0,1,0,0,1,0,0,162,180,Respiratory Disease
+401,82,Female,0,0,1,0,0,0,0,137,218,Heart Disease
+402,82,Female,0,0,0,0,0,0,1,129,257,Heart Disease
+403,36,Male,1,0,1,0,1,0,0,115,167,Flu
+404,67,Male,0,0,1,0,0,1,0,173,241,Heart Disease
+405,50,Male,0,0,0,0,0,0,1,139,242,Heart Disease
+406,30,Male,1,0,1,1,0,0,1,120,135,Flu
+407,66,Male,0,1,0,1,1,1,0,149,228,Diabetes Complication
+408,67,Female,0,0,0,0,0,0,1,115,169,Healthy
+409,74,Female,1,0,0,1,0,0,0,117,187,Flu
+410,80,Male,0,0,0,0,0,1,0,136,212,Diabetes Complication
+411,78,Male,0,0,0,0,1,0,0,170,189,Heart Disease
+412,27,Female,1,0,1,0,1,0,1,137,168,Flu
+413,39,Male,1,0,0,0,0,0,0,105,149,Healthy
+414,73,Female,0,0,1,0,0,1,0,130,226,Diabetes Complication
+415,79,Female,1,1,0,1,1,0,0,143,167,Flu
+416,59,Male,0,0,0,0,0,0,1,114,179,Healthy
+417,45,Female,0,1,0,1,1,0,1,144,149,Respiratory Disease
+418,26,Male,0,0,0,0,0,0,0,96,171,Healthy
+419,47,Female,0,0,0,0,0,0,1,109,236,Healthy
+420,70,Male,0,0,1,0,0,1,0,125,194,Diabetes Complication
+421,56,Female,0,0,0,0,0,0,0,147,161,Healthy
+422,49,Female,1,0,0,1,0,1,0,111,161,Flu
+423,21,Female,0,0,0,0,0,0,0,108,143,Healthy
+424,78,Female,0,0,1,0,0,1,0,112,187,Diabetes Complication
+425,21,Male,1,1,0,1,0,0,0,92,190,Flu
+426,68,Female,0,0,0,0,0,0,0,151,240,Heart Disease
+427,65,Female,0,0,0,0,0,0,0,109,172,Healthy
+428,75,Female,0,0,0,0,1,0,0,138,168,Healthy
+429,69,Female,1,0,0,0,0,0,0,121,192,Healthy
+430,48,Female,0,0,1,0,0,0,1,143,260,Heart Disease
+431,82,Female,0,0,0,0,1,0,1,140,251,Heart Disease
+432,43,Male,0,0,0,0,0,0,0,114,177,Healthy
+433,72,Female,0,0,0,0,0,0,0,99,152,Healthy
+434,50,Female,0,1,0,1,0,0,1,152,220,Heart Disease
+435,54,Male,0,0,0,0,1,0,0,173,213,Heart Disease
+436,38,Male,1,1,0,1,1,0,1,114,172,Respiratory Disease
+437,43,Male,0,0,1,0,0,0,1,107,161,Healthy
+438,48,Male,1,1,1,1,0,0,1,114,229,Flu
+439,63,Female,0,0,1,1,0,0,0,113,166,Healthy
+440,69,Male,0,0,0,0,0,1,0,105,137,Healthy
+441,34,Male,0,1,0,1,1,0,1,120,192,Respiratory Disease
+442,35,Female,0,0,1,0,0,0,1,84,214,Healthy
+443,81,Male,1,0,0,0,0,0,0,127,191,Respiratory Disease
+444,67,Female,0,0,1,0,0,1,0,121,159,Healthy
+445,51,Male,1,1,0,1,0,0,0,130,169,Flu
+446,69,Female,0,1,1,0,1,0,0,143,215,Respiratory Disease
+447,70,Male,1,0,0,0,0,1,0,143,158,Healthy
+448,85,Male,1,1,1,1,1,0,1,119,158,Respiratory Disease
+449,42,Female,0,1,1,0,1,1,0,108,198,Diabetes Complication
+450,44,Male,0,0,0,1,1,0,1,152,222,Heart Disease
+451,29,Male,0,0,0,0,0,0,0,111,100,Healthy
+452,50,Male,0,0,0,0,0,0,1,103,182,Healthy
+453,31,Male,0,0,0,0,0,0,0,89,168,Healthy
+454,42,Male,0,0,0,0,0,1,1,138,233,Diabetes Complication
+455,32,Male,1,1,1,0,1,1,1,101,202,Respiratory Disease
+456,31,Female,1,0,1,1,0,0,0,115,256,Flu
+457,67,Male,0,0,0,1,1,0,0,107,182,Healthy
+458,29,Female,1,1,1,1,0,0,1,107,255,Flu
+459,42,Male,1,0,1,1,1,0,0,156,225,Flu
+460,72,Male,0,0,0,1,0,0,1,104,211,Healthy
+461,55,Male,0,1,0,0,0,0,0,129,228,Healthy
+462,42,Male,0,1,0,1,0,0,1,128,193,Flu
+463,18,Male,1,1,1,1,0,0,0,116,165,Healthy
+464,31,Female,0,0,1,0,0,1,0,96,205,Diabetes Complication
+465,39,Male,1,1,0,1,1,0,0,93,175,Respiratory Disease
+466,63,Female,0,0,1,1,1,0,0,155,257,Heart Disease
+467,33,Male,0,0,1,0,0,1,0,138,221,Diabetes Complication
+468,35,Female,1,1,1,1,0,0,0,127,185,Flu
+469,74,Male,1,0,1,1,0,0,0,99,157,Healthy
+470,62,Female,1,0,1,1,0,1,1,121,180,Flu
+471,82,Male,0,0,0,0,1,0,0,127,274,Heart Disease
+472,54,Male,0,0,0,0,0,0,0,94,161,Healthy
+473,48,Male,0,0,0,0,0,0,0,140,214,Healthy
+474,38,Male,0,1,0,1,0,0,0,134,144,Flu
+475,72,Female,1,0,1,1,1,0,0,134,192,Flu
+476,62,Female,0,0,0,1,0,0,0,105,122,Healthy
+477,24,Male,0,1,1,1,1,0,1,114,177,Flu
+478,42,Male,0,0,0,1,0,0,0,116,201,Healthy
+479,24,Male,1,1,1,0,0,0,1,119,134,Flu
+480,36,Female,0,0,0,0,0,0,0,134,180,Healthy
+481,56,Male,0,0,1,1,0,1,0,142,196,Diabetes Complication
+482,42,Male,0,1,1,1,1,0,0,130,201,Respiratory Disease
+483,34,Male,0,0,0,0,0,0,1,107,175,Healthy
+484,55,Male,0,0,0,0,0,1,0,144,210,Diabetes Complication
+485,43,Male,0,0,0,0,0,0,0,144,256,Heart Disease
+486,61,Male,0,0,0,0,0,0,0,138,192,Healthy
+487,55,Female,1,0,1,0,0,0,1,114,186,Flu
+488,74,Male,0,0,1,0,1,0,0,161,194,Heart Disease
+489,68,Female,0,0,1,0,0,1,0,169,189,Heart Disease
+490,51,Female,0,1,0,1,1,0,0,100,163,Flu
+491,34,Female,0,0,0,0,0,0,0,118,197,Healthy
+492,43,Female,0,0,1,0,0,0,1,139,210,Heart Disease
+493,37,Female,0,0,1,0,1,0,0,111,164,Healthy
+494,70,Female,0,0,0,0,0,0,0,132,167,Healthy
+495,40,Male,0,0,0,0,0,0,1,132,233,Diabetes Complication
+496,67,Female,1,0,1,0,0,1,0,113,182,Flu
+497,26,Male,1,1,1,1,0,0,0,120,162,Flu
+498,46,Female,0,0,0,1,0,1,0,89,179,Healthy
+499,42,Male,0,1,1,0,0,0,1,172,210,Diabetes Complication
+500,30,Male,0,0,0,0,0,1,0,94,195,Healthy
+501,51,Female,0,0,0,0,0,0,0,127,201,Healthy
+502,73,Female,0,0,0,0,0,0,1,142,186,Healthy
+503,34,Male,0,0,1,0,0,0,0,119,177,Healthy
+504,63,Male,0,0,0,1,0,0,0,85,192,Healthy
+505,83,Female,0,1,0,0,1,0,1,141,250,Heart Disease
+506,47,Male,0,0,1,0,0,1,0,139,224,Heart Disease
+507,60,Female,0,0,0,0,1,0,0,127,269,Heart Disease
+508,39,Female,0,0,0,0,1,0,0,164,202,Heart Disease
+509,70,Male,0,0,0,0,0,0,0,146,166,Healthy
+510,75,Male,1,1,0,0,1,1,1,113,196,Respiratory Disease
+511,22,Male,0,1,1,1,0,0,0,118,197,Flu
+512,43,Male,1,0,1,1,1,1,1,133,174,Respiratory Disease
+513,35,Female,1,1,1,0,0,0,0,113,141,Respiratory Disease
+514,34,Male,1,0,0,1,0,0,0,115,100,Healthy
+515,46,Male,0,0,1,0,1,0,1,129,222,Heart Disease
+516,19,Female,0,0,0,0,0,0,0,93,208,Healthy
+517,32,Female,0,0,0,0,0,1,0,147,194,Diabetes Complication
+518,66,Female,1,1,0,1,0,0,0,110,167,Flu
+519,50,Female,0,0,0,0,1,1,0,138,220,Diabetes Complication
+520,59,Female,0,1,0,0,1,0,0,163,235,Heart Disease
+521,23,Male,0,1,0,0,0,0,0,93,193,Healthy
+522,79,Male,0,1,1,0,1,0,0,124,192,Heart Disease
+523,26,Female,0,0,1,0,0,0,1,105,141,Healthy
+524,81,Male,0,1,0,0,1,0,0,127,229,Respiratory Disease
+525,41,Female,0,0,0,0,0,0,0,126,167,Healthy
+526,57,Male,0,0,1,0,0,0,0,129,174,Healthy
+527,58,Male,0,0,0,0,0,0,0,98,191,Healthy
+528,27,Female,1,0,0,0,0,0,1,143,189,Flu
+529,71,Male,0,1,0,0,1,0,0,112,212,Respiratory Disease
+530,79,Female,1,0,0,1,1,0,0,145,220,Heart Disease
+531,58,Female,0,0,0,0,0,0,0,100,193,Healthy
+532,19,Female,0,1,1,0,0,0,0,92,212,Flu
+533,53,Male,0,0,1,0,0,1,1,152,183,Heart Disease
+534,41,Male,0,0,0,0,0,0,0,91,127,Healthy
+535,75,Male,1,0,0,0,1,0,0,156,142,Respiratory Disease
+536,65,Male,1,1,1,1,0,0,0,120,163,Flu
+537,44,Male,0,1,1,0,1,0,1,148,173,Heart Disease
+538,52,Female,0,0,1,0,0,1,0,146,227,Diabetes Complication
+539,68,Male,1,1,1,1,0,0,1,119,163,Flu
+540,73,Female,0,1,0,0,1,1,1,118,173,Respiratory Disease
+541,65,Female,0,0,0,0,0,0,0,117,164,Healthy
+542,39,Female,0,0,1,0,0,0,0,128,265,Diabetes Complication
+543,52,Female,0,1,1,0,0,0,1,122,187,Respiratory Disease
+544,28,Male,1,1,0,1,1,0,1,124,163,Flu
+545,59,Male,0,0,1,1,1,1,1,144,267,Heart Disease
+546,65,Female,0,0,0,0,0,0,0,94,192,Healthy
+547,40,Male,1,1,0,1,1,0,0,96,175,Respiratory Disease
+548,69,Female,0,0,0,1,0,1,0,130,184,Diabetes Complication
+549,84,Male,1,0,0,0,1,1,0,129,237,Diabetes Complication
+550,74,Female,0,0,0,0,1,0,1,111,228,Flu
+551,65,Female,0,1,0,1,0,1,0,139,217,Diabetes Complication
+552,44,Female,0,1,1,0,0,0,0,94,220,Healthy
+553,58,Female,0,0,1,0,1,0,1,118,150,Healthy
+554,66,Female,0,0,0,0,0,0,0,136,202,Healthy
+555,56,Male,0,0,0,0,0,0,0,101,158,Healthy
+556,41,Male,0,0,0,0,0,0,0,118,167,Healthy
+557,35,Male,0,0,0,1,1,1,0,147,262,Heart Disease
+558,67,Male,1,0,1,0,1,0,0,142,214,Respiratory Disease
+559,32,Male,0,1,1,0,0,0,1,140,209,Respiratory Disease
+560,28,Female,0,0,0,1,0,0,0,80,178,Healthy
+561,84,Female,0,0,1,0,1,0,0,147,231,Heart Disease
+562,44,Male,0,1,0,0,0,0,1,106,144,Healthy
+563,73,Male,0,0,1,0,0,1,0,145,220,Diabetes Complication
+564,60,Male,0,0,0,0,0,1,1,135,179,Healthy
+565,51,Male,0,1,1,0,1,0,0,134,232,Respiratory Disease
+566,67,Female,0,0,0,1,0,1,0,149,226,Diabetes Complication
+567,51,Female,1,0,1,0,0,0,1,129,166,Flu
+568,66,Female,0,1,1,0,0,0,0,151,177,Heart Disease
+569,72,Female,0,0,0,0,0,0,0,132,165,Healthy
+570,28,Female,0,0,0,0,0,0,0,115,209,Healthy
+571,37,Female,1,0,1,1,1,0,0,151,237,Diabetes Complication
+572,47,Female,1,1,0,0,0,0,1,129,216,Flu
+573,58,Male,0,0,1,0,0,0,0,116,147,Flu
+574,50,Female,0,0,1,0,1,1,0,131,233,Diabetes Complication
+575,42,Female,0,0,1,0,0,0,0,117,210,Healthy
+576,27,Female,0,0,0,0,0,1,0,120,233,Healthy
+577,36,Male,1,1,1,0,0,0,0,99,203,Respiratory Disease
+578,63,Male,0,0,0,0,0,1,0,115,145,Healthy
+579,24,Male,0,0,0,0,0,0,1,129,158,Healthy
+580,83,Female,0,0,1,0,0,0,1,151,229,Diabetes Complication
+581,22,Female,0,0,0,0,0,0,0,96,187,Healthy
+582,59,Male,1,0,1,0,0,1,0,138,162,Flu
+583,36,Female,0,1,0,0,0,0,1,106,244,Heart Disease
+584,64,Male,0,0,0,0,0,0,0,110,179,Healthy
+585,45,Male,0,0,1,0,0,1,1,131,217,Diabetes Complication
+586,30,Male,0,0,1,0,0,1,0,120,212,Diabetes Complication
+587,33,Female,0,1,0,0,0,0,0,117,229,Respiratory Disease
+588,85,Male,0,0,1,0,0,1,1,140,221,Diabetes Complication
+589,47,Male,0,0,0,0,0,0,0,105,117,Healthy
+590,35,Male,0,0,0,0,1,0,0,103,180,Healthy
+591,67,Male,1,1,1,0,0,1,0,80,203,Flu
+592,60,Female,0,0,0,0,0,0,0,119,184,Healthy
+593,29,Male,0,1,0,0,0,0,0,111,172,Healthy
+594,38,Female,1,0,1,1,0,0,1,87,227,Flu
+595,53,Male,1,0,0,0,0,0,0,126,213,Healthy
+596,43,Male,0,0,1,0,0,0,1,148,218,Heart Disease
+597,37,Male,1,0,0,0,0,0,0,114,178,Healthy
+598,43,Female,0,0,0,0,0,0,1,119,217,Heart Disease
+599,53,Male,0,0,1,0,1,0,0,80,176,Respiratory Disease
+600,54,Male,1,0,0,0,0,0,0,133,179,Respiratory Disease
+601,59,Female,0,0,0,0,0,0,1,124,125,Healthy
+602,78,Male,1,1,1,0,1,1,1,118,200,Respiratory Disease
+603,31,Male,1,1,1,1,0,0,1,120,195,Flu
+604,74,Female,0,0,0,0,0,0,0,156,152,Respiratory Disease
+605,79,Female,0,0,1,0,0,1,0,155,183,Diabetes Complication
+606,21,Female,0,0,0,0,0,1,0,90,144,Healthy
+607,37,Female,0,0,1,1,1,0,0,127,253,Diabetes Complication
+608,35,Female,0,1,1,1,1,1,0,128,130,Flu
+609,30,Male,1,0,1,1,0,0,0,120,161,Flu
+610,60,Female,0,0,0,0,0,1,0,114,168,Diabetes Complication
+611,32,Female,0,0,0,0,0,0,0,94,168,Healthy
+612,51,Female,1,1,1,1,0,0,0,116,220,Flu
+613,46,Female,0,0,0,0,0,0,0,101,139,Healthy
+614,65,Male,0,0,1,0,0,0,0,116,242,Healthy
+615,57,Male,0,0,0,1,1,0,0,151,233,Heart Disease
+616,61,Female,0,0,0,1,0,1,1,111,178,Healthy
+617,54,Male,0,0,0,0,0,0,1,105,167,Healthy
+618,35,Female,0,0,1,0,1,1,0,144,210,Diabetes Complication
+619,41,Female,0,0,0,0,0,1,0,126,228,Diabetes Complication
+620,81,Male,0,1,0,0,0,0,0,133,199,Respiratory Disease
+621,70,Male,1,1,1,1,0,0,0,129,211,Flu
+622,48,Male,0,0,0,0,0,0,0,109,202,Respiratory Disease
+623,67,Male,0,0,0,0,0,0,0,145,205,Healthy
+624,56,Male,0,0,0,0,1,1,0,149,254,Heart Disease
+625,25,Female,0,0,0,0,0,0,0,127,149,Healthy
+626,63,Male,1,0,0,0,1,0,0,148,265,Heart Disease
+627,30,Male,0,0,0,0,0,0,0,124,210,Healthy
+628,75,Male,1,1,0,1,1,0,1,132,190,Respiratory Disease
+629,63,Male,0,0,0,1,0,1,0,109,171,Healthy
+630,30,Male,1,1,0,0,1,0,1,137,181,Respiratory Disease
+631,35,Male,0,0,1,0,1,1,1,143,191,Diabetes Complication
+632,63,Female,0,1,1,0,0,1,0,136,195,Diabetes Complication
+633,82,Male,0,0,1,0,1,0,1,145,261,Heart Disease
+634,43,Female,0,0,0,0,0,0,0,88,178,Healthy
+635,62,Female,0,0,0,0,0,0,0,111,198,Healthy
+636,49,Female,0,0,0,0,0,0,1,125,176,Healthy
+637,63,Female,0,1,0,0,0,0,0,129,178,Heart Disease
+638,30,Female,0,0,1,0,0,1,0,141,165,Diabetes Complication
+639,41,Male,0,0,0,0,0,1,0,119,177,Healthy
+640,26,Female,0,0,0,0,0,0,0,96,166,Healthy
+641,59,Female,0,0,0,0,1,1,1,105,149,Healthy
+642,70,Male,0,1,1,0,0,0,0,114,222,Flu
+643,65,Female,0,0,0,0,0,0,0,135,161,Healthy
+644,40,Male,0,1,1,0,0,0,0,115,127,Respiratory Disease
+645,20,Female,0,0,0,0,0,0,1,148,145,Healthy
+646,67,Female,1,1,1,1,0,0,0,131,162,Healthy
+647,49,Female,1,0,1,1,1,1,1,114,191,Diabetes Complication
+648,32,Male,0,1,0,0,0,0,0,115,206,Healthy
+649,43,Female,0,0,1,0,1,0,1,89,168,Healthy
+650,29,Female,0,0,0,0,0,0,0,116,203,Healthy
+651,28,Female,0,0,0,0,0,0,0,128,147,Healthy
+652,50,Female,0,0,1,0,0,0,0,134,167,Diabetes Complication
+653,20,Male,1,1,1,0,1,1,0,109,219,Flu
+654,44,Male,0,0,0,0,0,0,0,95,155,Healthy
+655,70,Female,1,1,0,0,0,0,0,98,173,Flu
+656,59,Male,0,0,0,0,0,0,0,116,168,Healthy
+657,38,Female,1,0,0,0,0,0,0,155,162,Respiratory Disease
+658,36,Male,1,0,0,0,0,1,1,141,261,Diabetes Complication
+659,40,Male,1,0,0,0,0,0,0,113,158,Healthy
+660,44,Male,0,0,0,0,0,0,0,119,237,Healthy
+661,75,Male,1,1,0,0,1,0,0,135,217,Flu
+662,41,Male,0,0,0,0,0,1,1,88,155,Healthy
+663,35,Female,1,0,1,0,0,0,0,119,179,Flu
+664,46,Male,0,0,1,0,0,1,0,118,193,Diabetes Complication
+665,32,Female,0,0,0,1,0,0,0,146,140,Respiratory Disease
+666,50,Male,0,0,0,0,0,0,0,90,142,Healthy
+667,54,Male,0,0,0,0,0,1,1,101,201,Healthy
+668,31,Male,1,0,0,1,1,0,0,90,172,Flu
+669,67,Female,0,0,0,0,0,1,0,114,198,Healthy
+670,45,Male,0,0,0,1,1,0,1,141,198,Heart Disease
+671,60,Male,0,1,1,1,1,0,0,145,162,Respiratory Disease
+672,41,Male,0,0,0,1,0,1,0,114,238,Diabetes Complication
+673,45,Female,0,0,0,0,0,0,0,98,195,Healthy
+674,25,Female,0,0,0,0,1,0,0,117,147,Healthy
+675,52,Female,0,0,0,0,0,0,0,107,161,Healthy
+676,43,Female,1,0,0,1,1,0,0,119,189,Flu
+677,57,Female,1,0,1,1,0,0,1,129,173,Flu
+678,62,Female,0,0,0,0,0,0,0,80,188,Healthy
+679,46,Female,0,0,0,0,0,0,0,129,200,Healthy
+680,72,Female,0,1,0,0,0,1,1,155,207,Heart Disease
+681,68,Male,1,0,1,0,1,0,0,111,191,Flu
+682,59,Female,0,1,0,0,0,1,0,118,189,Respiratory Disease
+683,62,Male,1,0,1,0,0,1,0,148,248,Heart Disease
+684,61,Female,0,0,0,0,0,0,0,118,181,Healthy
+685,49,Female,0,1,0,0,1,0,1,141,199,Respiratory Disease
+686,34,Female,1,1,1,0,1,0,1,121,185,Respiratory Disease
+687,35,Female,0,0,0,0,1,0,0,120,176,Healthy
+688,29,Female,0,1,1,0,0,0,0,89,156,Healthy
+689,24,Female,0,0,0,0,0,0,0,87,164,Healthy
+690,37,Female,0,0,0,0,0,0,0,123,226,Healthy
+691,71,Female,0,0,1,0,0,1,0,130,195,Diabetes Complication
+692,58,Male,0,0,1,1,0,1,1,116,234,Diabetes Complication
+693,47,Female,1,0,0,0,0,1,0,141,212,Diabetes Complication
+694,59,Male,1,0,1,0,0,1,0,117,180,Diabetes Complication
+695,23,Female,0,0,0,0,0,0,0,101,189,Healthy
+696,78,Male,0,0,1,0,1,0,1,124,225,Diabetes Complication
+697,67,Female,0,0,1,0,1,1,0,154,209,Diabetes Complication
+698,67,Male,1,0,0,1,1,0,1,102,184,Respiratory Disease
+699,40,Male,1,1,0,0,0,0,0,138,176,Flu
+700,37,Female,1,0,1,0,0,0,0,120,178,Flu
+701,64,Female,0,0,0,0,0,0,0,130,159,Healthy
+702,81,Male,0,1,0,0,1,0,0,134,201,Respiratory Disease
+703,27,Male,0,0,0,0,0,0,1,116,201,Healthy
+704,25,Female,0,1,0,1,1,0,0,110,182,Respiratory Disease
+705,28,Female,0,1,0,1,0,0,1,137,170,Respiratory Disease
+706,78,Male,0,0,1,1,0,1,0,139,217,Diabetes Complication
+707,38,Male,0,1,1,0,0,0,0,122,222,Heart Disease
+708,75,Male,0,0,1,0,0,0,0,127,225,Healthy
+709,30,Female,0,0,1,1,1,1,1,153,204,Diabetes Complication
+710,65,Female,0,0,1,0,1,1,0,144,214,Diabetes Complication
+711,57,Male,0,0,0,0,0,0,0,109,176,Healthy
+712,55,Male,0,1,1,0,1,0,0,112,206,Respiratory Disease
+713,73,Female,0,0,0,0,0,0,0,98,128,Healthy
+714,65,Male,0,0,0,1,0,0,0,106,180,Healthy
+715,38,Male,0,0,0,0,1,0,1,129,158,Healthy
+716,37,Male,0,0,0,0,0,0,0,106,134,Healthy
+717,65,Male,0,0,0,0,0,0,0,105,180,Healthy
+718,76,Female,0,0,0,1,0,1,0,166,262,Diabetes Complication
+719,64,Male,0,0,1,0,1,1,0,176,232,Heart Disease
+720,47,Male,0,1,0,1,0,0,0,120,227,Flu
+721,65,Male,1,0,0,0,0,0,0,104,154,Healthy
+722,58,Male,0,1,0,1,0,0,1,114,121,Flu
+723,31,Male,0,1,1,1,1,0,1,91,252,Flu
+724,32,Male,1,1,1,1,1,0,0,128,138,Flu
+725,33,Male,0,0,0,0,0,0,0,105,200,Healthy
+726,42,Female,0,0,0,0,0,0,0,138,218,Heart Disease
+727,46,Male,0,0,0,0,0,0,0,103,135,Healthy
+728,33,Female,0,0,0,0,0,0,0,97,141,Healthy
+729,74,Female,0,0,1,0,0,1,0,111,240,Diabetes Complication
+730,42,Female,0,0,0,0,0,0,0,105,185,Healthy
+731,38,Male,0,0,0,0,0,0,0,101,174,Healthy
+732,18,Male,0,0,0,0,0,0,0,96,183,Healthy
+733,40,Female,0,0,1,0,1,0,0,163,236,Heart Disease
+734,61,Male,1,1,0,0,0,1,1,120,189,Diabetes Complication
+735,81,Female,1,1,0,0,1,0,0,102,178,Respiratory Disease
+736,62,Female,0,0,0,0,0,0,0,107,214,Healthy
+737,31,Male,0,1,0,0,1,0,1,116,176,Respiratory Disease
+738,79,Female,1,1,1,0,0,1,0,155,185,Diabetes Complication
+739,22,Female,0,0,0,0,0,0,0,95,180,Healthy
+740,61,Female,0,0,0,0,0,0,0,80,131,Healthy
+741,54,Female,1,1,1,1,0,0,0,107,156,Flu
+742,60,Female,1,0,1,0,0,0,0,191,233,Heart Disease
+743,47,Male,1,0,0,1,1,0,0,109,186,Flu
+744,28,Female,0,0,0,0,1,0,1,104,178,Healthy
+745,74,Female,0,0,0,0,1,1,0,136,177,Diabetes Complication
+746,64,Male,1,1,0,1,0,0,0,139,167,Flu
+747,21,Female,0,0,0,0,0,0,0,123,189,Healthy
+748,50,Male,0,0,0,0,0,1,0,93,170,Healthy
+749,47,Male,0,0,0,0,1,0,1,138,218,Heart Disease
+750,75,Female,0,0,0,0,0,0,0,140,237,Heart Disease
+751,53,Male,1,0,0,0,0,0,0,115,216,Healthy
+752,58,Male,1,0,0,0,0,1,0,118,258,Diabetes Complication
+753,19,Male,0,0,0,0,0,0,1,132,139,Healthy
+754,40,Male,0,0,0,0,0,1,1,116,196,Diabetes Complication
+755,60,Male,0,1,1,1,1,0,0,107,168,Heart Disease
+756,39,Male,0,0,0,0,0,1,0,145,193,Diabetes Complication
+757,38,Male,0,0,0,0,0,0,0,100,171,Healthy
+758,40,Male,0,0,0,0,0,0,1,96,216,Healthy
+759,31,Male,0,0,1,0,0,0,0,97,150,Healthy
+760,44,Male,1,0,1,0,1,0,0,156,233,Heart Disease
+761,42,Male,0,0,0,0,0,0,0,136,140,Healthy
+762,58,Female,0,0,0,0,0,0,1,151,239,Heart Disease
+763,63,Female,1,0,1,0,0,0,1,94,206,Flu
+764,77,Male,1,1,1,0,1,0,1,151,214,Respiratory Disease
+765,51,Male,0,1,0,0,1,0,0,141,251,Respiratory Disease
+766,84,Female,0,0,0,0,0,1,0,120,225,Diabetes Complication
+767,67,Male,0,0,0,0,0,0,0,144,176,Healthy
+768,39,Male,1,1,0,1,0,0,0,111,192,Flu
+769,21,Female,1,0,0,0,0,0,0,90,176,Healthy
+770,56,Female,0,1,1,0,0,1,1,131,190,Diabetes Complication
+771,48,Male,0,1,0,1,0,0,0,137,189,Flu
+772,59,Male,0,0,0,0,1,1,0,130,208,Diabetes Complication
+773,38,Male,0,1,1,0,1,1,0,126,225,Diabetes Complication
+774,39,Female,0,0,1,0,1,0,0,143,259,Heart Disease
+775,59,Female,0,0,0,0,0,0,0,125,201,Healthy
+776,45,Male,0,0,0,0,0,0,0,157,175,Healthy
+777,24,Male,0,0,0,0,0,0,0,105,157,Healthy
+778,73,Female,0,1,1,0,0,1,0,90,190,Healthy
+779,46,Male,1,0,0,1,1,0,0,141,234,Respiratory Disease
+780,34,Male,1,1,0,1,0,0,1,121,209,Respiratory Disease
+781,45,Male,0,1,0,0,1,0,0,113,131,Healthy
+782,68,Male,0,0,0,0,1,0,0,126,246,Diabetes Complication
+783,30,Female,0,0,1,0,0,0,0,139,156,Healthy
+784,46,Male,0,0,1,0,0,0,0,140,234,Healthy
+785,74,Male,1,0,1,1,0,1,0,158,257,Diabetes Complication
+786,82,Female,0,0,1,0,0,1,0,166,186,Heart Disease
+787,83,Male,0,0,1,0,0,1,0,145,228,Diabetes Complication
+788,72,Male,0,0,1,0,1,0,0,124,202,Diabetes Complication
+789,75,Female,0,0,0,0,1,0,0,114,125,Healthy
+790,73,Male,0,1,1,0,1,0,1,105,197,Respiratory Disease
+791,52,Female,0,0,0,0,0,0,0,100,167,Healthy
+792,39,Female,0,0,1,1,0,1,0,160,287,Diabetes Complication
+793,36,Female,0,0,1,1,0,1,0,156,214,Diabetes Complication
+794,73,Male,0,0,0,0,0,0,0,113,195,Healthy
+795,83,Female,0,1,1,1,0,0,0,142,207,Respiratory Disease
+796,22,Male,0,0,0,0,0,0,0,125,170,Healthy
+797,45,Male,0,0,0,0,0,1,0,116,172,Healthy
+798,62,Female,0,0,0,0,0,0,0,118,212,Healthy
+799,74,Male,0,0,0,0,0,0,0,103,156,Healthy
+800,49,Female,1,0,0,1,0,1,0,162,237,Diabetes Complication
+801,27,Male,0,0,0,0,0,0,0,110,172,Healthy
+802,61,Male,1,0,0,0,0,0,1,107,151,Healthy
+803,40,Female,0,1,0,0,0,1,0,106,199,Healthy
+804,61,Male,0,0,0,0,0,0,0,108,197,Healthy
+805,47,Female,0,0,1,0,0,0,0,169,181,Heart Disease
+806,35,Male,0,0,0,1,1,1,0,138,195,Diabetes Complication
+807,46,Female,0,0,0,0,0,1,1,144,100,Healthy
+808,39,Female,0,0,0,0,0,0,0,99,179,Healthy
+809,46,Male,0,1,0,0,0,0,0,119,197,Healthy
+810,31,Male,0,0,1,0,0,0,0,104,141,Healthy
+811,65,Male,1,1,1,1,1,0,0,133,235,Flu
+812,62,Male,0,0,0,0,0,0,1,120,171,Healthy
+813,48,Female,0,1,0,0,0,0,1,103,208,Respiratory Disease
+814,29,Female,0,1,0,1,1,0,0,102,109,Respiratory Disease
+815,30,Male,0,1,0,1,1,0,0,120,195,Respiratory Disease
+816,70,Female,1,1,1,0,1,0,0,97,243,Respiratory Disease
+817,48,Female,0,0,1,0,0,0,0,130,173,Healthy
+818,25,Female,0,0,0,0,0,0,0,137,149,Healthy
+819,21,Male,0,0,0,0,0,0,0,105,196,Healthy
+820,68,Male,0,0,0,0,0,0,1,142,161,Healthy
+821,26,Male,1,0,0,0,0,0,0,122,208,Respiratory Disease
+822,51,Female,0,0,0,0,1,0,0,124,230,Heart Disease
+823,59,Female,0,0,0,0,0,0,0,97,144,Healthy
+824,66,Male,0,0,0,0,0,1,1,130,176,Healthy
+825,66,Female,0,0,0,0,0,0,0,139,150,Healthy
+826,44,Female,1,0,1,0,1,1,1,132,199,Diabetes Complication
+827,68,Male,0,0,0,0,1,1,0,144,232,Heart Disease
+828,72,Female,0,0,0,1,0,0,0,98,199,Healthy
+829,83,Female,1,0,0,0,0,0,0,138,230,Respiratory Disease
+830,35,Male,1,1,0,1,1,0,0,133,186,Flu
+831,38,Male,0,0,0,0,0,0,0,93,191,Healthy
+832,43,Female,1,1,1,0,0,0,0,118,173,Flu
+833,59,Female,0,0,0,0,0,0,0,123,126,Healthy
+834,20,Female,0,0,0,0,0,0,0,114,166,Healthy
+835,63,Female,1,1,0,0,1,0,0,117,177,Respiratory Disease
+836,56,Male,1,1,1,1,1,0,1,153,223,Heart Disease
+837,52,Male,0,1,1,0,1,0,0,137,241,Heart Disease
+838,50,Male,1,0,0,0,0,0,0,122,184,Healthy
+839,64,Male,0,0,1,0,0,1,0,132,210,Diabetes Complication
+840,78,Male,0,0,0,0,0,1,0,165,216,Diabetes Complication
+841,39,Male,0,0,0,0,0,0,0,125,166,Healthy
+842,38,Male,1,1,0,0,1,0,0,124,150,Respiratory Disease
+843,47,Female,0,0,0,0,0,0,1,136,194,Diabetes Complication
+844,45,Male,1,1,0,1,0,1,0,116,187,Flu
+845,59,Male,0,0,0,0,0,0,0,102,110,Healthy
+846,56,Female,0,0,0,0,0,0,0,96,168,Healthy
+847,48,Female,0,0,0,0,0,0,0,105,159,Healthy
+848,31,Female,0,1,0,0,0,0,1,95,194,Healthy
+849,66,Male,0,0,0,0,0,1,0,109,191,Healthy
+850,37,Male,0,0,0,1,0,0,0,104,241,Healthy
+851,25,Male,0,1,0,0,1,0,0,103,200,Respiratory Disease
+852,73,Male,0,0,0,0,1,1,0,105,166,Healthy
+853,49,Female,0,0,1,0,1,0,1,141,176,Respiratory Disease
+854,51,Female,0,1,1,0,0,0,0,115,178,Flu
+855,63,Male,1,0,0,0,0,0,1,122,227,Respiratory Disease
+856,61,Female,0,1,0,0,0,0,1,133,120,Healthy
+857,44,Female,0,0,1,1,1,0,0,141,239,Heart Disease
+858,74,Male,0,0,0,0,0,0,0,131,175,Healthy
+859,45,Female,0,0,0,1,1,1,0,124,265,Diabetes Complication
+860,40,Male,0,0,0,0,0,0,0,144,145,Healthy
+861,47,Female,1,1,1,0,0,0,0,119,217,Respiratory Disease
+862,50,Male,0,0,0,1,0,0,0,124,210,Healthy
+863,57,Male,1,0,1,0,0,0,0,107,211,Flu
+864,64,Female,0,0,0,0,1,1,1,121,230,Diabetes Complication
+865,38,Female,0,0,1,0,0,0,0,106,155,Healthy
+866,64,Male,0,1,1,0,1,1,1,148,251,Respiratory Disease
+867,58,Female,1,1,1,0,0,0,0,122,220,Flu
+868,73,Male,0,0,0,0,0,1,1,166,218,Diabetes Complication
+869,59,Female,0,0,0,0,0,0,0,110,142,Healthy
+870,56,Male,0,0,0,0,0,0,0,92,175,Healthy
+871,33,Male,0,0,0,0,0,0,0,136,191,Healthy
+872,73,Female,0,0,0,0,0,0,0,121,138,Healthy
+873,24,Male,0,0,0,0,0,0,0,106,156,Healthy
+874,61,Female,1,0,1,1,0,1,0,118,195,Diabetes Complication
+875,56,Female,1,1,0,1,0,0,0,111,150,Flu
+876,22,Male,0,0,0,0,0,0,0,132,189,Healthy
+877,29,Male,0,1,1,1,1,0,0,119,214,Respiratory Disease
+878,75,Male,0,0,0,1,1,0,0,127,192,Respiratory Disease
+879,48,Female,0,0,0,0,0,1,0,121,244,Diabetes Complication
+880,28,Female,0,0,0,0,0,0,1,122,118,Healthy
+881,61,Female,0,1,1,1,0,0,0,107,201,Respiratory Disease
+882,48,Male,1,1,0,0,1,0,0,92,214,Respiratory Disease
+883,64,Female,0,0,0,0,0,0,0,149,180,Healthy
+884,59,Female,0,1,0,1,0,0,0,119,174,Flu
+885,56,Female,0,1,1,0,1,1,0,143,253,Heart Disease
+886,65,Female,0,0,0,0,1,0,0,153,187,Heart Disease
+887,83,Male,1,0,1,0,0,1,0,159,177,Diabetes Complication
+888,66,Male,0,0,1,1,0,0,0,139,170,Flu
+889,56,Male,0,1,1,1,0,0,0,149,183,Respiratory Disease
+890,82,Male,1,1,0,0,1,1,0,125,194,Diabetes Complication
+891,29,Male,0,0,0,1,0,0,1,105,184,Healthy
+892,80,Female,0,0,1,0,1,1,0,127,240,Diabetes Complication
+893,59,Female,1,1,1,0,0,1,0,140,182,Flu
+894,79,Female,0,0,0,0,1,1,0,135,178,Heart Disease
+895,36,Female,0,1,1,0,0,0,0,92,161,Healthy
+896,76,Male,1,0,1,1,1,1,0,138,163,Flu
+897,66,Male,0,0,0,0,0,1,0,141,223,Heart Disease
+898,35,Male,0,0,1,0,1,1,0,134,214,Diabetes Complication
+899,74,Female,0,0,0,0,0,0,0,151,219,Heart Disease
+900,39,Male,0,0,1,0,0,0,0,108,188,Healthy
+901,52,Male,0,0,0,0,0,0,0,116,155,Healthy
+902,43,Male,0,0,0,0,0,0,0,117,184,Healthy
+903,54,Male,0,1,1,1,0,0,0,124,184,Flu
+904,77,Female,1,1,0,0,0,0,0,142,224,Respiratory Disease
+905,70,Female,0,1,1,0,0,0,0,115,213,Respiratory Disease
+906,75,Female,1,0,0,0,0,1,0,129,140,Flu
+907,20,Female,1,1,0,0,1,0,0,101,170,Flu
+908,44,Male,0,0,1,1,0,1,1,129,270,Heart Disease
+909,65,Male,0,0,0,0,0,0,0,107,196,Healthy
+910,36,Male,0,1,0,0,0,0,0,117,214,Flu
+911,65,Male,0,0,0,0,0,0,0,108,145,Healthy
+912,68,Female,0,0,0,0,0,0,1,121,154,Healthy
+913,60,Female,1,1,0,0,1,0,0,139,173,Respiratory Disease
+914,27,Female,1,0,1,1,0,0,0,135,197,Flu
+915,40,Female,0,0,0,0,0,0,0,97,187,Healthy
+916,63,Male,0,1,0,0,1,0,0,122,191,Respiratory Disease
+917,74,Female,1,0,1,1,1,0,0,120,159,Flu
+918,27,Male,1,1,1,1,0,0,0,144,215,Flu
+919,45,Male,0,0,1,1,1,0,0,158,232,Heart Disease
+920,20,Male,0,0,0,0,0,0,0,106,122,Healthy
+921,60,Male,1,1,1,1,0,0,1,104,227,Flu
+922,22,Female,1,0,1,0,0,0,0,104,187,Flu
+923,36,Male,0,0,1,0,1,1,1,152,213,Diabetes Complication
+924,79,Female,0,0,1,0,0,1,0,130,182,Diabetes Complication
+925,49,Male,0,0,0,0,0,0,0,139,167,Healthy
+926,30,Male,1,1,1,0,0,0,0,134,153,Flu
+927,84,Female,1,0,1,0,1,0,1,121,174,Respiratory Disease
+928,62,Female,0,1,0,0,0,0,0,110,159,Healthy
+929,35,Female,1,1,1,1,1,0,1,108,177,Respiratory Disease
+930,27,Male,0,0,0,0,0,0,0,101,190,Healthy
+931,38,Male,0,1,0,0,1,0,0,160,230,Heart Disease
+932,68,Male,0,0,1,0,0,1,0,99,204,Diabetes Complication
+933,35,Female,0,0,0,0,0,0,0,105,175,Healthy
+934,79,Male,0,0,0,0,0,1,0,143,253,Diabetes Complication
+935,33,Male,0,0,1,0,1,0,0,153,150,Respiratory Disease
+936,37,Male,0,0,1,0,0,0,1,126,226,Heart Disease
+937,56,Male,0,1,1,0,0,0,1,135,196,Flu
+938,76,Female,1,1,1,1,0,1,0,110,261,Respiratory Disease
+939,49,Male,1,0,0,0,0,1,0,137,240,Flu
+940,29,Male,0,1,0,0,0,0,0,101,172,Healthy
+941,83,Male,0,0,1,0,1,1,1,112,219,Diabetes Complication
+942,81,Male,0,0,1,0,0,1,1,135,198,Diabetes Complication
+943,45,Male,0,0,0,1,0,0,0,100,200,Healthy
+944,51,Male,0,1,0,0,0,0,1,115,131,Healthy
+945,43,Male,0,0,0,0,0,0,0,99,150,Healthy
+946,63,Male,1,0,1,1,0,0,0,119,236,Heart Disease
+947,56,Female,0,0,0,0,0,0,0,128,118,Healthy
+948,47,Female,0,0,0,1,1,0,0,128,236,Heart Disease
+949,50,Female,0,0,0,0,1,1,0,148,198,Heart Disease
+950,66,Female,0,0,1,0,0,1,1,138,237,Diabetes Complication
+951,32,Male,0,0,0,0,0,0,0,121,210,Healthy
+952,73,Female,0,1,1,0,0,0,1,140,189,Respiratory Disease
+953,38,Female,0,1,0,1,0,0,0,100,237,Respiratory Disease
+954,34,Male,1,0,1,0,1,0,1,113,132,Healthy
+955,30,Female,0,0,0,0,1,0,0,95,238,Healthy
+956,72,Male,1,1,0,0,0,0,0,113,187,Flu
+957,27,Male,0,1,0,0,0,0,1,105,166,Healthy
+958,38,Male,0,0,0,0,0,0,0,117,163,Healthy
+959,67,Female,0,0,0,0,0,0,0,94,188,Healthy
+960,74,Male,0,0,0,0,1,0,1,107,174,Healthy
+961,40,Female,0,0,0,0,0,0,1,151,150,Respiratory Disease
+962,61,Male,0,1,0,0,0,0,1,129,136,Healthy
+963,31,Female,0,1,0,1,1,0,0,118,199,Respiratory Disease
+964,66,Male,0,0,0,0,0,0,0,80,130,Healthy
+965,68,Female,0,0,1,0,0,1,1,155,195,Respiratory Disease
+966,47,Female,1,1,0,0,0,0,1,101,169,Respiratory Disease
+967,61,Male,0,0,0,0,0,0,0,92,183,Healthy
+968,50,Female,1,1,0,0,1,1,0,105,186,Respiratory Disease
+969,36,Male,0,0,0,0,0,0,1,127,216,Heart Disease
+970,39,Female,0,0,0,0,1,0,0,104,196,Respiratory Disease
+971,85,Male,0,0,0,0,1,0,0,162,220,Heart Disease
+972,58,Female,0,0,0,0,0,1,1,137,218,Heart Disease
+973,44,Female,1,1,0,1,1,0,1,109,197,Respiratory Disease
+974,21,Male,0,0,0,0,0,0,0,126,158,Healthy
+975,55,Male,0,0,1,0,0,0,0,138,200,Healthy
+976,48,Male,0,0,1,0,1,1,0,158,212,Heart Disease
+977,30,Female,0,0,1,0,1,1,0,94,206,Respiratory Disease
+978,54,Female,0,1,0,0,0,0,0,154,206,Heart Disease
+979,23,Male,0,0,0,0,0,0,0,110,176,Healthy
+980,80,Female,0,1,1,1,0,0,1,148,163,Respiratory Disease
+981,44,Female,0,0,0,0,0,0,1,114,169,Healthy
+982,63,Female,0,0,0,1,1,0,0,136,209,Diabetes Complication
+983,55,Female,0,0,0,1,0,0,0,100,127,Healthy
+984,36,Female,0,0,1,0,0,1,0,139,264,Diabetes Complication
+985,35,Male,1,1,0,1,0,0,1,116,212,Respiratory Disease
+986,39,Male,0,0,0,0,0,0,0,102,135,Healthy
+987,70,Male,0,1,1,1,0,0,0,116,233,Flu
+988,30,Male,0,0,0,1,0,0,0,121,183,Healthy
+989,61,Male,1,1,1,0,1,0,0,140,153,Respiratory Disease
+990,23,Male,1,1,0,1,0,1,1,88,199,Flu
+991,32,Male,0,0,0,0,0,1,0,141,253,Diabetes Complication
+992,30,Female,1,1,1,1,0,0,0,128,165,Flu
+993,20,Female,1,1,1,0,1,0,0,104,166,Flu
+994,47,Male,0,0,1,0,1,0,0,128,250,Heart Disease
+995,54,Male,0,0,0,0,0,0,0,100,173,Healthy
+996,26,Male,0,0,0,0,0,1,0,107,166,Healthy
+997,53,Male,0,0,0,0,1,0,0,140,231,Heart Disease
+998,53,Male,0,0,0,0,0,1,1,141,229,Diabetes Complication
+999,67,Male,0,1,1,0,1,1,0,160,207,Diabetes Complication
+1000,29,Male,0,0,0,0,0,1,1,134,142,Healthy
+1001,66,Female,0,0,1,1,0,1,1,128,247,Diabetes Complication
+1002,62,Female,0,0,0,0,0,0,1,129,180,Healthy
+1003,65,Female,0,0,0,1,1,0,0,100,180,Healthy
+1004,24,Male,0,0,0,0,0,0,1,108,169,Healthy
+1005,60,Male,1,1,0,0,0,0,1,97,156,Healthy
+1006,42,Male,0,1,0,0,1,0,0,136,227,Diabetes Complication
+1007,52,Male,0,0,1,0,1,1,0,91,164,Diabetes Complication
+1008,81,Female,0,0,0,0,1,0,0,149,185,Heart Disease
+1009,34,Male,1,0,1,1,1,1,0,151,196,Diabetes Complication
+1010,19,Male,1,1,0,0,1,0,0,129,185,Flu
+1011,37,Male,0,1,1,0,1,0,0,129,174,Respiratory Disease
+1012,31,Female,0,0,1,0,0,0,0,89,128,Healthy
+1013,55,Male,0,0,1,0,0,0,0,144,194,Heart Disease
+1014,42,Female,0,0,0,0,1,1,0,139,227,Heart Disease
+1015,43,Male,0,0,0,1,0,0,0,93,167,Healthy
+1016,57,Female,1,1,1,0,0,1,0,117,186,Respiratory Disease
+1017,64,Male,0,1,0,0,0,1,0,103,124,Healthy
+1018,54,Female,1,0,0,1,0,0,1,120,187,Flu
+1019,64,Male,1,0,0,0,0,0,0,121,163,Healthy
+1020,78,Male,1,1,0,1,0,0,0,121,172,Flu
+1021,20,Male,0,0,0,0,0,0,0,101,165,Healthy
+1022,52,Female,0,1,0,0,0,1,0,153,254,Diabetes Complication
+1023,85,Male,0,1,1,0,0,1,0,157,216,Diabetes Complication
+1024,67,Male,0,0,1,0,0,0,0,97,167,Healthy
+1025,84,Female,1,1,1,1,1,0,1,133,176,Respiratory Disease
+1026,36,Male,1,1,1,1,1,0,1,115,151,Flu
+1027,33,Male,0,0,0,0,0,0,1,125,168,Healthy
+1028,53,Female,0,0,1,0,1,0,0,104,179,Healthy
+1029,39,Male,0,1,0,0,0,0,0,113,161,Healthy
+1030,65,Male,0,0,1,0,1,1,0,171,231,Diabetes Complication
+1031,54,Male,0,0,1,0,1,1,0,165,258,Heart Disease
+1032,31,Female,0,0,0,0,0,0,0,130,174,Healthy
+1033,74,Female,1,0,0,1,1,1,0,130,176,Diabetes Complication
+1034,69,Male,1,0,1,0,1,0,0,106,197,Respiratory Disease
+1035,24,Male,1,1,1,0,0,0,0,133,241,Flu
+1036,47,Male,1,1,0,0,0,0,0,115,180,Respiratory Disease
+1037,42,Male,1,0,0,1,0,0,1,99,184,Healthy
+1038,45,Male,1,0,0,1,0,1,0,128,169,Flu
+1039,63,Male,1,0,0,0,1,0,0,126,161,Healthy
+1040,30,Female,0,0,0,0,0,1,0,91,219,Healthy
+1041,67,Female,1,1,0,1,0,0,0,119,199,Flu
+1042,64,Female,0,0,1,0,0,0,1,129,293,Heart Disease
+1043,63,Female,0,0,0,1,0,0,1,138,223,Heart Disease
+1044,77,Female,0,0,1,0,0,0,0,153,282,Heart Disease
+1045,70,Female,0,0,0,0,0,0,0,115,173,Healthy
+1046,31,Female,0,0,0,0,1,0,0,117,163,Healthy
+1047,72,Female,0,0,0,0,0,0,1,119,182,Healthy
+1048,46,Male,1,0,0,1,0,1,0,127,235,Diabetes Complication
+1049,53,Female,0,1,1,1,0,0,0,126,189,Flu
+1050,73,Female,0,1,0,0,0,0,1,129,182,Healthy
+1051,44,Male,0,0,0,0,0,0,0,142,231,Heart Disease
+1052,72,Male,0,0,0,1,0,0,0,121,197,Healthy
+1053,55,Female,1,0,1,0,0,0,0,125,272,Heart Disease
+1054,58,Female,0,0,0,1,0,0,0,139,188,Healthy
+1055,25,Female,0,0,0,0,0,0,0,105,170,Healthy
+1056,37,Female,0,0,0,0,0,0,0,88,206,Healthy
+1057,70,Female,1,0,1,0,0,0,0,101,212,Heart Disease
+1058,43,Female,1,0,0,1,1,1,0,135,213,Heart Disease
+1059,32,Female,0,1,1,1,0,0,0,135,158,Flu
+1060,35,Male,0,0,0,0,0,0,0,122,221,Healthy
+1061,61,Female,0,0,0,0,0,0,0,123,197,Healthy
+1062,50,Female,0,0,0,1,0,0,0,117,180,Healthy
+1063,77,Female,0,0,1,0,0,1,0,133,133,Diabetes Complication
+1064,66,Male,0,0,0,0,0,0,1,114,197,Healthy
+1065,28,Female,0,0,0,0,0,0,0,115,164,Healthy
+1066,78,Male,0,1,1,0,1,0,1,118,173,Respiratory Disease
+1067,31,Female,1,1,0,1,0,0,1,112,173,Flu
+1068,23,Female,0,1,0,0,0,0,0,119,137,Healthy
+1069,65,Female,0,0,0,1,0,0,1,115,172,Healthy
+1070,80,Female,0,1,1,0,0,1,1,141,283,Heart Disease
+1071,42,Female,0,1,0,0,0,0,0,116,149,Healthy
+1072,52,Male,0,0,1,0,0,0,0,146,188,Diabetes Complication
+1073,68,Female,0,1,1,1,1,0,0,120,179,Respiratory Disease
+1074,85,Female,1,0,0,0,0,1,0,119,173,Diabetes Complication
+1075,38,Male,0,0,0,0,1,0,0,110,172,Healthy
+1076,38,Female,0,0,0,1,0,0,0,100,159,Healthy
+1077,45,Female,0,0,0,0,0,0,0,162,212,Heart Disease
+1078,56,Female,0,1,0,1,1,0,0,124,228,Respiratory Disease
+1079,38,Male,0,0,1,1,1,0,0,128,205,Heart Disease
+1080,52,Male,0,1,0,0,0,0,0,106,209,Respiratory Disease
+1081,78,Female,0,1,0,0,0,1,1,132,226,Heart Disease
+1082,53,Male,0,0,1,0,1,1,0,90,165,Respiratory Disease
+1083,76,Female,1,1,1,0,0,0,0,141,193,Flu
+1084,48,Male,0,0,0,0,1,0,0,122,179,Healthy
+1085,71,Male,0,0,0,0,0,0,0,141,200,Heart Disease
+1086,60,Female,0,0,0,0,0,0,0,119,223,Healthy
+1087,39,Male,1,1,0,0,0,1,0,143,230,Diabetes Complication
+1088,50,Female,0,0,0,0,0,0,0,111,111,Healthy
+1089,61,Male,0,0,0,0,0,0,0,80,170,Healthy
+1090,44,Male,0,0,0,0,0,0,1,106,207,Healthy
+1091,73,Female,1,0,1,0,1,1,1,138,237,Diabetes Complication
+1092,37,Female,0,0,0,0,0,0,0,93,152,Healthy
+1093,27,Male,0,1,1,0,0,1,0,108,124,Respiratory Disease
+1094,80,Male,1,0,1,1,0,0,0,126,154,Flu
+1095,69,Male,0,0,1,0,0,1,0,136,172,Healthy
+1096,33,Male,0,1,1,0,0,0,1,112,149,Flu
+1097,19,Male,0,0,1,0,0,0,0,110,179,Healthy
+1098,35,Male,1,0,0,1,0,0,0,93,196,Healthy
+1099,34,Male,0,0,0,1,0,0,0,111,166,Healthy
+1100,77,Male,1,1,0,0,1,0,1,129,221,Respiratory Disease
+1101,73,Female,0,0,0,0,1,0,1,143,225,Heart Disease
+1102,70,Male,0,0,0,1,0,0,1,118,181,Respiratory Disease
+1103,81,Female,0,0,1,1,0,1,0,181,212,Diabetes Complication
+1104,35,Female,1,1,0,1,1,0,0,113,223,Respiratory Disease
+1105,78,Female,0,0,1,0,0,1,0,134,196,Diabetes Complication
+1106,75,Male,1,0,1,0,1,1,0,136,264,Heart Disease
+1107,21,Female,0,0,1,0,0,0,0,109,209,Healthy
+1108,40,Female,0,1,0,1,0,0,0,90,167,Flu
+1109,79,Female,0,0,1,0,0,0,0,141,279,Diabetes Complication
+1110,72,Female,0,0,0,1,0,0,0,96,203,Healthy
+1111,40,Female,0,0,0,0,0,0,0,112,175,Healthy
+1112,58,Male,1,0,0,1,0,0,0,125,129,Flu
+1113,25,Male,0,0,0,0,0,0,0,100,150,Healthy
+1114,27,Female,0,0,0,0,0,0,0,144,176,Healthy
+1115,29,Female,0,0,1,0,0,0,0,116,195,Healthy
+1116,49,Female,0,0,1,0,0,1,1,134,200,Diabetes Complication
+1117,65,Male,1,1,1,1,0,0,0,111,175,Flu
+1118,44,Female,0,0,1,1,1,0,0,129,188,Respiratory Disease
+1119,58,Female,0,0,1,0,1,0,0,150,231,Heart Disease
+1120,41,Female,1,1,1,1,1,0,0,82,166,Flu
+1121,38,Male,0,0,0,0,0,1,0,117,185,Healthy
+1122,53,Male,0,0,1,1,1,1,0,157,225,Heart Disease
+1123,32,Male,0,0,1,0,0,1,0,137,216,Diabetes Complication
+1124,36,Male,0,0,0,0,0,0,0,89,198,Healthy
+1125,36,Female,0,1,0,0,0,0,0,113,133,Healthy
+1126,75,Male,0,0,0,0,0,0,0,120,196,Healthy
+1127,60,Female,1,0,0,1,1,0,1,119,210,Flu
+1128,52,Female,0,1,1,1,0,0,0,114,134,Flu
+1129,85,Female,0,0,1,0,0,0,0,138,253,Heart Disease
+1130,40,Male,0,0,1,0,1,1,0,109,203,Diabetes Complication
+1131,77,Male,1,1,0,0,1,1,0,138,217,Respiratory Disease
+1132,47,Female,1,1,0,1,0,0,1,107,193,Respiratory Disease
+1133,66,Male,0,0,0,0,0,0,0,146,240,Heart Disease
+1134,22,Male,1,0,1,0,0,0,0,96,208,Healthy
+1135,41,Male,0,0,1,0,1,0,1,120,186,Respiratory Disease
+1136,73,Female,0,0,0,0,0,0,1,108,146,Healthy
+1137,68,Male,0,0,1,0,0,0,0,125,162,Flu
+1138,38,Female,0,1,0,0,1,0,0,95,208,Respiratory Disease
+1139,46,Female,0,1,1,0,0,0,0,116,192,Respiratory Disease
+1140,67,Female,0,0,0,1,0,0,1,140,173,Flu
+1141,52,Female,1,1,1,0,0,0,1,121,175,Respiratory Disease
+1142,18,Male,1,1,0,1,1,0,0,117,166,Healthy
+1143,32,Female,1,1,1,0,1,0,1,136,198,Respiratory Disease
+1144,65,Female,0,0,1,0,1,0,1,147,227,Heart Disease
+1145,74,Female,0,1,0,1,1,1,0,145,212,Diabetes Complication
+1146,74,Male,0,0,0,0,0,0,0,117,198,Healthy
+1147,19,Female,0,0,0,0,0,0,0,98,183,Healthy
+1148,61,Female,0,0,0,0,0,0,1,104,135,Healthy
+1149,46,Female,1,1,1,0,0,0,0,137,172,Flu
+1150,58,Female,1,1,1,0,0,1,1,135,193,Respiratory Disease
+1151,26,Female,0,0,1,1,0,0,1,94,235,Flu
+1152,35,Female,0,0,0,0,0,0,0,109,140,Healthy
+1153,48,Female,0,0,0,0,1,1,0,161,255,Heart Disease
+1154,70,Male,0,0,1,0,0,1,0,103,179,Healthy
+1155,72,Female,0,0,1,0,0,0,0,134,205,Heart Disease
+1156,66,Male,0,0,1,0,0,0,0,139,220,Heart Disease
+1157,57,Male,0,0,1,0,1,0,0,111,184,Diabetes Complication
+1158,63,Male,0,1,0,0,0,1,0,150,189,Diabetes Complication
+1159,44,Male,0,0,1,0,0,0,0,95,206,Healthy
+1160,67,Female,0,1,0,1,0,1,0,106,154,Flu
+1161,28,Male,1,1,1,0,0,0,1,114,209,Respiratory Disease
+1162,74,Female,0,0,1,0,0,0,0,146,206,Diabetes Complication
+1163,30,Male,0,0,0,0,0,0,0,112,164,Healthy
+1164,44,Female,0,0,0,1,0,1,0,151,208,Diabetes Complication
+1165,60,Male,0,0,0,0,0,0,0,112,134,Healthy
+1166,44,Male,1,0,1,0,0,0,0,125,228,Flu
+1167,45,Male,0,1,0,0,1,1,0,149,257,Heart Disease
+1168,84,Female,0,1,1,0,0,1,0,127,253,Diabetes Complication
+1169,64,Male,0,0,0,0,0,0,0,95,158,Healthy
+1170,29,Female,1,0,0,0,0,0,1,108,189,Flu
+1171,73,Female,1,0,1,1,0,0,0,132,192,Flu
+1172,38,Male,0,0,0,0,0,0,1,93,217,Healthy
+1173,60,Female,0,0,0,0,0,0,1,159,279,Heart Disease
+1174,33,Male,0,0,0,0,0,1,1,98,137,Healthy
+1175,24,Male,0,0,0,0,0,0,0,93,187,Healthy
+1176,73,Female,0,0,0,1,1,1,1,105,177,Respiratory Disease
+1177,40,Male,0,0,0,0,0,0,0,124,170,Healthy
+1178,39,Female,0,0,0,0,0,1,0,110,221,Diabetes Complication
+1179,70,Male,1,0,1,1,0,0,0,108,177,Flu
+1180,80,Male,0,1,1,1,0,1,0,113,154,Flu
+1181,61,Male,0,0,0,1,0,0,0,102,206,Healthy
+1182,57,Female,0,0,0,0,1,0,1,147,200,Heart Disease
+1183,73,Female,0,0,0,0,0,0,0,130,168,Healthy
+1184,51,Male,1,0,0,0,0,0,1,124,241,Respiratory Disease
+1185,32,Male,0,1,0,1,1,0,1,96,171,Respiratory Disease
+1186,57,Female,0,0,0,0,0,0,0,123,207,Healthy
+1187,83,Female,0,0,1,0,0,1,0,179,216,Heart Disease
+1188,65,Female,0,0,1,0,1,0,1,179,247,Heart Disease
+1189,71,Female,0,1,0,0,0,0,0,109,172,Healthy
+1190,41,Female,0,0,1,0,0,0,0,98,152,Healthy
+1191,27,Male,0,0,0,0,1,0,0,131,180,Healthy
+1192,21,Female,0,0,0,1,0,0,1,142,187,Flu
+1193,83,Female,0,0,1,0,0,1,0,132,209,Diabetes Complication
+1194,51,Female,0,0,0,0,0,0,0,143,212,Heart Disease
+1195,37,Female,0,0,0,0,1,0,1,134,213,Heart Disease
+1196,71,Male,0,0,0,1,1,0,0,129,190,Healthy
+1197,51,Female,0,1,0,1,0,0,0,125,180,Flu
+1198,48,Female,1,1,0,0,1,0,0,127,186,Respiratory Disease
+1199,54,Male,0,0,1,0,0,0,1,111,218,Diabetes Complication
+1200,26,Male,1,0,0,1,0,0,0,116,158,Flu
