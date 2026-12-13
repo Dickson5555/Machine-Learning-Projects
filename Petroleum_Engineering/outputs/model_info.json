@@ -1,0 +1,23 @@
+{
+  "horizon_days": 30,
+  "features": [
+    "oil_now_r",
+    "oil_lag1_r",
+    "oil_lag3_r",
+    "oil_lag7_r",
+    "oil_lag14_r",
+    "oil_lag30_r",
+    "oil_mean14_r",
+    "oil_mean30_r",
+    "oil_mean60_r",
+    "oil_std7_r",
+    "oil_std30_r",
+    "trend_30_60_r",
+    "trend_7_30"
+  ],
+  "target": "oil rate in 30 days divided by the 7-day average oil rate (clipped to 0-5)",
+  "how_to_use": "prediction (Sm3/day) = model.predict(features) clipped to [0, 5] * oil_mean7",
+  "train_period": "up to 2014-12-31",
+  "validation_period": "2015",
+  "test_period": "2016"
+}
